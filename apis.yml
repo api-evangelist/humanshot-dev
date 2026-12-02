@@ -1,0 +1,28 @@
+aid: humanshot-dev
+name: HumanShot GEO Probe API
+description: 'HumanShot GEO Probe API is a company surfaced via the API Evangelist harvest backlog (source:
+  new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/humanshot-dev/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-02'
+modified: '2026-12-02'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://humanshot.dev/
+- type: Documentation
+  url: https://humanshot.dev/en/#api
+x-submission-notes: 'api-search/inbox#84: APIs.json https://humanshot.dev/.well-known/apis.json, RFC 9727
+  api-catalog, x402 paid operation'
+x-submission-probe: apis.json 200, invented path 404
